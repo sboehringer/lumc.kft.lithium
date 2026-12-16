@@ -1,0 +1,6 @@
+{
+ "results": "bcabdc9448fd4e3fc7e439345403b6f5",
+ "build": "grch38",
+ "dbsnp": "/home/pingu/Documents/Projekte/2026-09-Lithium Guchelaar/src/data_catalogue/hg38/GCF_000001405.40.gz",
+ "liftover": "ucsc_chain"
+}

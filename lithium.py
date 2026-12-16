@@ -976,8 +976,8 @@ def read_chain_blocks(chain_path, chroms):
 
 def liftover(chroms, positions, chain_path):
 	"""Converts (1-based) positions with a UCSC liftOver chain file, locally.
-	A position covered by several chains is mapped by the highest-scoring
-	one. Returns a list of (chrom, pos) tuples, or None where a position
+	A position covered by several chains is mapped by the highest-scoring.
+	Returns a list of (chrom, pos) tuples, or None where a position
 	does not fall within an aligned block."""
 	chroms = [str(c) for c in chroms]
 	blocks = read_chain_blocks(chain_path, set(chroms))
@@ -1376,7 +1376,7 @@ def main(argv=None):
 
 	dbsnp_path = args.dbsnp or os.path.abspath(os.path.join(args.dbsnp_dir, DBSNP_URL.rsplit("/", 1)[-1]))
 	final = run_step(
-		"05_final_results_dbsnp_hg19",
+		"05_final_results",
 		lambda: convert_to_rs_hg19(results, args.build, args.dbsnp or ensure_dbsnp(args.dbsnp_dir), args.dbsnp_dir),
 		args.outdir, args.reuse,
 		params={"results": results_fp, "build": args.build, "dbsnp": dbsnp_path, "liftover": "ucsc_chain"},

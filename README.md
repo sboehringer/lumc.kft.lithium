@@ -18,4 +18,5 @@ python3 lithium.py -h
 
 Intermediate results are stored in the folder given by `--outdir`
 
-For each stage of the analysis intermediate results are stored. These results are reused by option `--reuse`. For a full reproduction, `--reuse` must not be used.
+For each stage of the analysis intermediate results are stored. These results are reused by option `--reuse`. For a full reproduction, `--reuse` must not be used. The dbsnp database for mapping `hg38` is not included in the repository (27Gb).
+
