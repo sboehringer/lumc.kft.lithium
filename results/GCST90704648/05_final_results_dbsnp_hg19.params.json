@@ -1,6 +1,0 @@
-{
- "results": "bcabdc9448fd4e3fc7e439345403b6f5",
- "build": "grch38",
- "dbsnp": "/home/pingu/.local/share/container-shares/claude/src/lithium/src/data_catalogue/hg38/GCF_000001405.40.gz",
- "liftover": "ucsc_chain"
-}
