@@ -1,4 +1,4 @@
-# Analysis & Results for Genetic association of Lithium homeostasis genes with Alzheimer's
+# Analysis & Results for Genetic association of Lithium assoicated genes with Alzheimer's
 
 ## Analysis
 
